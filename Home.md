@@ -2,4 +2,4 @@ Welcome to the stivenfory wiki!
 
 ## Índice de navegación
 
-[Explicación del proyecto](/Proyecto.md)
+[Explicación del proyecto](./Proyecto)
